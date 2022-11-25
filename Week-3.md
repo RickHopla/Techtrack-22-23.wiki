@@ -14,7 +14,7 @@ Ticks: om hoeveel moet een waarde op de as komen
 
 [https://stackoverflow.com/questions/44261122/how-can-i-grab-a-selection-of-markers-with-leaflet-draw](https://stackoverflow.com/questions/44261122/how-can-i-grab-a-selection-of-markers-with-leaflet-draw)
 
-#******Clarify gastcollege:******
+******Clarify gastcollege:******
 
 Stappen binnen Clarify:
 
