@@ -73,12 +73,12 @@ JS
 
 **************Alle cliches op een rijtje:**************
 
-Know your audience
-kaderen, kaderen, kaderen
-Less is More
-Think outside of the box (or bar chart)
-Function over form
-If you can dream it, you can build it.
+* Know your audience
+* kaderen, kaderen, kaderen
+* Less is More
+* Think outside of the box (or bar chart)
+* Function over form
+* If you can dream it, you can build it.
 
 # Opdrachten
 
